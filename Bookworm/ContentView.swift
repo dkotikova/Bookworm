@@ -27,9 +27,9 @@ struct ContentView: View {
                                 .font(.largeTitle)
                             
                             VStack(alignment: .leading) {
-                                Text(book.title)
+                                Text(book.title.isEmpty ? "Untitled" : book.title)
                                     .font(.headline)
-                                Text(book.author)
+                                Text(book.author.isEmpty ? "Unknown Author" : book.author)
                                     .foregroundStyle(.secondary)
                             }
                         }
